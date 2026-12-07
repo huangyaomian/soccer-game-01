@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b2e1a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #eafff0;
+}
+#wrap { width: min(1280px, 100vw); }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #2f9e44;
+  border-radius: 6px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+}
+#hint {
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: #c8f0d2;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 0 0 6px 6px;
+}
